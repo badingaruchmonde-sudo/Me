@@ -1,0 +1,301 @@
+body{
+    height:100vh;
+    width: 100vw;
+    background: linear-gradient(135deg, orange, purple);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background: url("aka.jpg");
+    background-size: contain;
+    backdrop-filter: blur(10px);
+}
+
+.container{
+    height:94%;
+    width:80%;
+    border-radius: 15px;
+    box-shadow: 15px 15px 10px 0px rgb(7, 6, 7);
+    background-image: url("BG4.png");
+    background-size: cover;
+    justify-self: center;
+    margin-top:15px;
+    margin-bottom:15px;
+}
+
+
+.header{
+    height:40%;
+    width:100%;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-evenly;
+}
+
+.header .selfImage {
+   margin-top: 4%;
+   height:fit-content;
+   width:45%;
+   background-color: rgb(187, 19, 19);
+   border-radius: 55px ;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+
+   animation: selfAnimation;
+   animation-timeline: view;
+   animation-duration: 1s;
+
+}
+
+@keyframes selfAnimation {
+    from{
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to{
+         opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.selfImage img{
+    height: 180px;
+    width:185px;
+    border-radius: 50%;
+    margin: 10px;
+}
+
+.header .buttons{
+    height:7%;
+     padding:6%;
+    display: flex;
+
+    animation: buttAnimation;
+   animation-timeline: view;
+   animation-duration: 1s;
+}
+
+@keyframes buttAnimation {
+    from{
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.buttons ul{
+    display:flex;
+    gap:20px;
+}
+
+.buttons ul li{
+    list-style: none;
+    
+}
+
+.buttons ul li a{
+    text-decoration: none;
+    color:rgb(182, 21, 182);
+    transition: 0.5s;
+}
+
+.buttons ul li a:hover{
+    
+    border-color: rgb(140, 9, 192);
+    color:rgb(140, 9, 192);
+}
+
+.corps{
+    height:50%;
+    width:100%;
+    color:white;
+    
+    
+    
+}
+
+.corps .Me{
+    display: flex;
+    justify-content: space-evenly;
+    display: flex;
+    justify-content: space-between;
+    justify-content: space-evenly;
+}
+
+.moi{
+    height:20%;
+    width:70%;
+    margin-left: 10%;
+    flex-wrap: wrap;
+
+    animation:Slide both;
+    animation-duration: 1s;
+    animation-timeline:view;
+    transition: ease;
+}
+
+@keyframes Slide {
+    from{
+        opacity:0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform: translateX(0);
+    }
+}
+
+.Contact{
+    width:35%;
+    height:20%;
+
+    animation:contactAnimation;
+    animation-timeline: view;
+    animation-duration: 1s ;
+
+}
+
+@keyframes contactAnimation {
+    from{
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.Contact a{
+    color:purple;
+    text-decoration: none;
+}
+
+.Contact span{
+    color:purple;
+}
+
+.Contact a:hover{
+    color:rgb(140, 9, 192);
+}
+
+#About{
+    color:rgb(187, 19, 19);
+}
+
+#Cont{
+    color:rgb(187, 19, 19);
+}
+
+
+
+
+#Barre{
+    height:159px;
+    width:3px;
+    background-color: rgb(92, 122, 92);
+    margin-top: 2%;
+    margin-right: 3%;
+    border-radius: 4px;
+
+    animation: barreAnimation;
+    animation-timeline: view;
+    animation-duration: 1s;
+}
+
+@keyframes barreAnimation {
+    from{
+        opacity: 0;
+        transform: scaleY(0);
+    }
+    to{
+        opacity: 1;
+        transform: scaleY(1);
+        
+    }
+}
+
+
+
+.corps .SeeMore{ 
+display: flex;
+position: absolute;
+top:78%;
+left: 18%;
+}
+
+.SeeMore{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.SeeMore button{
+    padding:10%;
+    width:150px;
+    background-color: rgb(187, 19, 19);
+    border-radius:10px;
+    border: none;
+    transition: 0.5s;
+
+    animation:buttonAnimation both;
+    animation-duration: 1s;
+    animation-timeline: view;
+    
+}
+
+@keyframes buttonAnimation {
+    from{
+        opacity: 0;
+        scale:0;
+    }
+    to{
+        opacity: 1;
+        scale:1;
+    }
+}
+
+.SeeMore a{
+    text-decoration: none;
+    font-weight: bold;
+    color: black;
+}
+
+.SeeMore button:hover {
+    cursor: pointer;
+    background-color: rgb(134, 49, 160);
+    width: 200px;
+}
+
+/* N'oublie pas l'espace après le "and" ! */
+@media all and (max-width: 480px) { 
+    /* On cible le header pour que l'image et le texte s'empilent */
+    .header {
+        display: flex;
+        flex-direction: column; 
+        align-items: center;
+        text-align: center;
+    }
+
+    /* On s'assure que la liste de boutons s'empile aussi */
+    .buttons ul {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        gap: 10px;
+    }
+
+    /* Le corps de la page */
+    .corps {
+        padding: 10px;
+    }
+}
+
+
+
+
+
+
